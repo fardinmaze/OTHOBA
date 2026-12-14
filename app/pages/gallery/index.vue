@@ -17,7 +17,7 @@ const signatures = computed(() => products.value.slice(0, 6))
     <SectionHeading :title="$t('gallery.signature')" />
     <div class="grid-cards">
       <NuxtLink v-for="p in signatures" :key="p.slug" :to="{ path: localePath('/gallery/design'), query: { from: p.slug } }">
-        <NuxtImg :src="p.images[0]" :alt="l(p.name)" width="480" height="600" fit="cover" sizes="50vw md:25vw" loading="lazy" />
+        <NuxtImg :src="p.images[0]" :alt="l(p.name)" width="480" height="600" fit="cover" sizes="sm:50vw md:25vw" loading="lazy" />
         <p>{{ l(p.name) }}</p>
       </NuxtLink>
     </div>

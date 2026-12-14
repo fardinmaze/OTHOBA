@@ -24,13 +24,15 @@
     "lead": "Choose a saree from the collections, or design your own and have it woven for you.",
     "explore": "Explore collections",
     "design": "Design your saree",
-    "heroAlt": "A maroon Jamdani saree with gold motifs, worn beside a gramophone",
+    "heroAlt": "Models wearing Othoba Jamdani sarees",
     "pathCollections": "Woven and ready, chosen as they are.",
     "pathGallery": "Choose the fabric, colour, motif, border and anchal.",
     "featuredEyebrow": "The Green Room",
     "featured": "From the collections",
     "motifs": "Motifs",
-    "motifsLead": "The patterns you can have woven."
+    "motifsLead": "The patterns you can have woven.",
+    "pause": "Pause video",
+    "play": "Play video"
   },
   "collections": {
     "lead": "Sarees already woven, grouped by story.",

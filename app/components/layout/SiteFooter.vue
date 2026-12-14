@@ -7,7 +7,7 @@ const links = ['care', 'shipping', 'made-to-order', 'contact', 'privacy', 'terms
   <footer class="footer">
     <div class="flowers" aria-hidden="true"><UiFlower v-for="n in 14" :key="n" /></div>
     <div class="container">
-      <Wordmark />
+      <div class="logo"><Wordmark /></div>
       <nav :aria-label="$t('footer.info')">
         <NuxtLink v-for="slug in links" :key="slug" :to="localePath(`/${slug}`)">{{ $t(`info.${slug}.title`) }}</NuxtLink>
       </nav>
@@ -22,5 +22,6 @@ const links = ['care', 'shipping', 'made-to-order', 'contact', 'privacy', 'terms
 .container { display: grid; gap: var(--space-8); padding-top: var(--space-12); color: var(--color-zari-soft); }
 nav { display: flex; flex-wrap: wrap; gap: var(--space-6); }
 a { color: var(--color-text-on-brand); font-size: var(--text-sm); }
+.logo { justify-self: start; padding: var(--space-4); background: var(--color-bg); --logo-height: 112px; }
 .note { font-size: var(--text-xs); margin: 0; }
 </style>

@@ -8,8 +8,8 @@ const alt = computed(() => l(props.product.name))
 <template>
   <NuxtLink class="card" :to="localePath(`/products/${product.slug}`)">
     <div class="media">
-      <NuxtImg :src="product.images[0]" :alt="alt" width="480" height="600" fit="cover" sizes="50vw md:33vw lg:25vw" loading="lazy" />
-      <NuxtImg v-if="product.images[1]" class="second" :src="product.images[1]" alt="" width="480" height="600" fit="cover" sizes="50vw md:33vw lg:25vw" loading="lazy" />
+      <NuxtImg :src="product.images[0]" :alt="alt" width="480" height="600" fit="cover" sizes="sm:50vw md:33vw lg:25vw" loading="lazy" />
+      <NuxtImg v-if="product.images[1]" class="second" :src="product.images[1]" alt="" width="480" height="600" fit="cover" sizes="sm:50vw md:33vw lg:25vw" loading="lazy" />
     </div>
     <p class="eyebrow">{{ $t(`status.${product.status}`) }}</p>
     <h3>{{ product.name.en }}</h3>

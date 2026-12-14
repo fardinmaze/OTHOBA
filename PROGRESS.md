@@ -2,6 +2,14 @@
 
 Newest entries first.
 
+## 2026-12-14 (3): logos, favicon and video hero
+
+### Done
+- English (`logo-1-03`) and Bangla (`logo-1-02`) logos in the header, footer and error page
+- Favicon and app icons from `icon-01`
+- Home hero now plays the three `v2` reels, with a pause button
+- Fixed: the craft page image loaded at 2 pixels wide and showed as a flat colour block
+
 ## 2026-12-14 (2): first implementation of the specs
 
 ### Done
@@ -16,7 +24,7 @@ Newest entries first.
 - Fixed: bag, drafts and saved designs were stored in cookies; now in localStorage
 
 ### Placeholders (need the client)
-- Logo files and cover art: not in the two Drive folders, so the wordmark is typeset
+- Vector (SVG) logo files; the current ones are PNG
 - Product names, prices, stock, lead times, option catalog, advance percentage
 - Bangla copy needs a native review
 - Info page text (care, shipping, terms, privacy)
@@ -25,7 +33,6 @@ Newest entries first.
 - Directus and PostgreSQL, then server-side saved designs and orders
 - Payments (SSLCommerz, Stripe), order emails, sign-in and order timeline
 - PNG snapshot for weavers, drape view, SEO data, accessibility and performance passes
-- Reels are not used yet
 
 ## 2026-12-14 (1): project setup
 

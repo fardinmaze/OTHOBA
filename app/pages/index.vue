@@ -14,6 +14,7 @@ const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll(
 <template>
   <div ref="root">
     <section class="hero">
+      <HeroReels />
       <div class="words">
         <p class="eyebrow" data-reveal>{{ $t('home.eyebrow') }}</p>
         <h1 data-reveal>{{ $t('home.title') }}</h1>
@@ -23,17 +24,16 @@ const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll(
           <NuxtLink class="btn btn--on-brand" :to="localePath('/gallery')">{{ $t('home.design') }}</NuxtLink>
         </div>
       </div>
-      <NuxtImg class="shot" src="/images/sarees/maroon-2.jpg" :alt="$t('home.heroAlt')" width="900" height="1125" fit="cover" sizes="100vw md:50vw" preload />
     </section>
 
     <section class="paths">
       <NuxtLink :to="localePath('/collections')">
-        <NuxtImg src="/images/sarees/pair-1.jpg" alt="" width="800" height="1000" fit="cover" sizes="100vw md:50vw" loading="lazy" />
+        <NuxtImg src="/images/sarees/pair-1.jpg" alt="" width="800" height="1000" fit="cover" sizes="sm:100vw md:50vw" loading="lazy" />
         <h2>{{ $t('nav.collections') }}</h2>
         <p>{{ $t('home.pathCollections') }}</p>
       </NuxtLink>
       <NuxtLink :to="localePath('/gallery')">
-        <NuxtImg src="/images/sarees/olive-still.jpg" alt="" width="800" height="1000" fit="cover" sizes="100vw md:50vw" loading="lazy" />
+        <NuxtImg src="/images/sarees/olive-still.jpg" alt="" width="800" height="1000" fit="cover" sizes="sm:100vw md:50vw" loading="lazy" />
         <h2>{{ $t('nav.gallery') }}</h2>
         <p>{{ $t('home.pathGallery') }}</p>
       </NuxtLink>
@@ -61,12 +61,12 @@ const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll(
 </template>
 
 <style scoped>
-.hero { display: grid; background: var(--color-surface-brand); color: var(--color-text-on-brand); min-height: 100svh; }
-.words { align-self: center; padding: var(--space-32) var(--gutter) var(--space-12); }
+.hero { position: relative; display: flex; align-items: flex-end; margin-top: var(--header-height); min-height: calc(100svh - var(--header-height)); background: var(--color-surface-brand); color: var(--color-text-on-brand); }
+.words { position: relative; z-index: 1; width: 100%; padding: var(--space-32) var(--gutter) var(--space-24); background: linear-gradient(transparent, color-mix(in srgb, var(--color-surface-dark) 80%, transparent) 40%); pointer-events: none; }
+.words a { pointer-events: auto; }
 h1 { font-size: var(--text-hero); color: var(--color-text-on-brand); }
 .eyebrow { color: var(--color-zari-soft); }
 .ctas { display: flex; flex-wrap: wrap; gap: var(--space-4); margin-top: var(--space-8); }
-.shot { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 5; }
 .paths { display: grid; gap: var(--gutter); padding: var(--section-y) var(--gutter) 0; }
 .paths a { text-decoration: none; color: var(--color-text); }
 .paths img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: var(--space-4); }
@@ -74,8 +74,6 @@ h1 { font-size: var(--text-hero); color: var(--color-text-on-brand); }
 .motifs svg { width: 72px; height: 72px; }
 .motifs p { margin: 0; font-size: var(--text-sm); }
 @media (min-width: 1024px) {
-  .hero { grid-template-columns: 1fr 1fr; }
-  .shot { max-height: 100svh; aspect-ratio: auto; }
   .paths { grid-template-columns: 1fr 1fr; }
 }
 </style>

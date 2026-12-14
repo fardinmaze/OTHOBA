@@ -144,7 +144,7 @@ function startOver() {
 .started { color: var(--color-text-muted); margin-block: var(--space-4) 0; }
 .shared { display: grid; gap: var(--gutter); }
 .workspace { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); padding: var(--space-4) var(--gutter) var(--space-32); }
-.stage { position: sticky; top: 72px; z-index: 5; background: var(--color-bg); padding-bottom: var(--space-2); }
+.stage { position: sticky; top: var(--header-height); z-index: 5; background: var(--color-bg); padding-bottom: var(--space-2); }
 .stage :deep(svg) { max-height: 34vh; }
 .views { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 ol { display: flex; overflow-x: auto; gap: var(--space-4); list-style: none; padding: 0; margin: 0 0 var(--space-4); }
@@ -158,9 +158,9 @@ ol { display: flex; overflow-x: auto; gap: var(--space-4); list-style: none; pad
 .confirm::backdrop { background: var(--color-surface-dark); opacity: 0.4; }
 @media (min-width: 1024px) {
   .workspace { grid-template-columns: 180px minmax(0, 1fr) 420px; align-items: start; gap: var(--gutter); }
-  .stage { top: 96px; }
+  .stage { top: 112px; }
   .stage :deep(svg) { max-height: 60vh; }
   ol { flex-direction: column; overflow: visible; gap: 0; }
-  .rail { position: sticky; top: 96px; }
+  .rail { position: sticky; top: 112px; }
 }
 </style>

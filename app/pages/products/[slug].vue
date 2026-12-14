@@ -20,7 +20,7 @@ const name = (list, code) => l(list.find((x) => x.code === code)?.name)
     <div class="layout">
       <div class="gallery">
         <button class="main" :aria-label="$t('product.zoom')" @click="zoom.showModal()">
-          <NuxtImg :src="product.images[active]" :alt="l(product.name)" width="900" height="1125" fit="cover" sizes="100vw md:55vw" />
+          <NuxtImg :src="product.images[active]" :alt="l(product.name)" width="900" height="1125" fit="cover" sizes="sm:100vw md:55vw" />
         </button>
         <div v-if="product.images.length > 1" class="thumbs">
           <button v-for="(src, i) in product.images" :key="src" :aria-label="`${l(product.name)} ${i + 1}`" :aria-pressed="i === active" @click="active = i">

@@ -1,13 +1,15 @@
-<!-- PLACEHOLDER: typeset wordmark. The logo files (design-system.md §2) were not in the Drive folders. -->
+<!-- Client logo lockups: logo-1-03 (English) and logo-1-02 (Bangla). Plum on light surfaces only. -->
 <script setup>
 const { locale } = useI18n()
+const logo = computed(() => (locale.value === 'bn'
+  ? { src: '/brand/othoba-logo-bn.png', alt: 'অথবা', width: 287, height: 320 }
+  : { src: '/brand/othoba-logo-en.png', alt: 'othoba', width: 340, height: 320 }))
 </script>
 
 <template>
-  <span class="wordmark" :lang="locale">{{ locale === 'bn' ? 'অথবা' : 'othoba' }}</span>
+  <img class="wordmark" v-bind="logo">
 </template>
 
 <style scoped>
-.wordmark { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; line-height: 1; }
-.wordmark[lang='bn'] { font-family: var(--font-bangla-display); }
+.wordmark { height: var(--logo-height, 80px); width: auto; }
 </style>

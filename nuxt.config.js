@@ -33,5 +33,9 @@ export default defineNuxtConfig({
     '/bn/checkout/**': { ssr: false },
     '/bn/account/**': { ssr: false },
   },
-  app: { head: { title: 'OTHOBA', link: [{ rel: 'icon', href: '/favicon.ico' }] } },
+  app: { head: { title: 'OTHOBA', link: [
+    { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },
+    { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/brand/icon-192.png' },
+    { rel: 'apple-touch-icon', href: '/brand/icon-180.png' },
+  ] } },
 })

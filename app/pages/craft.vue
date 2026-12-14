@@ -12,7 +12,7 @@ const thumb = (svg) => svg.replaceAll('PAINT', 'var(--color-brand)')
   <div ref="root" class="container page-top section">
     <SectionHeading as="h1" :eyebrow="$t('nav.craft')" :title="$t('craft.title')" :lead="$t('craft.lead')" />
     <p>{{ $t('craft.body') }}</p>
-    <NuxtImg src="/images/sarees/olive-still.jpg" :alt="$t('craft.imageAlt')" width="1200" height="800" fit="cover" sizes="100vw" />
+    <NuxtImg src="/images/sarees/olive-still.jpg" :alt="$t('craft.imageAlt')" width="1200" height="800" fit="cover" sizes="sm:100vw lg:1440px" />
     <UiDivider />
     <SectionHeading :title="$t('craft.glossary')" />
     <dl>

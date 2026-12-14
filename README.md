@@ -20,5 +20,5 @@ npm run preview
 
 ## Placeholders
 
-Product names, prices, lead times, the option catalog (`server/data/`), Bangla copy, the typeset
-wordmark and the flower ornament are stand-ins until the client confirms them. Payment is not connected.
+Product names, prices, lead times, the option catalog (`server/data/`), Bangla copy
+and the flower ornament are stand-ins until the client confirms them. Payment is not connected.

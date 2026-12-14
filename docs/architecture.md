@@ -319,5 +319,10 @@ NUXT_PUBLIC_PLAUSIBLE_DOMAIN=
 - **Share links** use `?s=<design>` (read-only review). `?d=` is the visitor's own draft.
 - **Saved designs** are stored in the browser until accounts exist.
 - **Preview** has flat, motif, border and anchal views. The drape view needs drape artwork.
+- **Logos**: `logo-1-03` (English) and `logo-1-02` (Bangla) lockups; `icon-01` is the favicon.
+- **Header is solid on every page**, including home: the plum lockup cannot sit over video. This
+  replaces the transparent-over-hero header in design-system.md §9.2. The footer shows it on a light panel.
+- **Home hero** plays the client's three reels (one on phones), trimmed of title intro and end card,
+  720 x 1280, no sound, in `public/videos/`. Move them to a CDN before launch.
 - **Not built yet**: Directus, database, saving designs on the server, PNG snapshot, payments, checkout
   and order APIs, sign-in, order timeline, email, analytics, SEO data (JSON-LD, sitemap, hreflang).

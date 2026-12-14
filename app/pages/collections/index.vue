@@ -11,7 +11,7 @@ const { data: collections } = await useFetch('/api/collections')
     <SectionHeading as="h1" :title="$t('nav.collections')" :lead="$t('collections.lead')" />
     <div class="list">
       <NuxtLink v-for="c in collections" :key="c.slug" :to="localePath(`/collections/${c.slug}`)">
-        <NuxtImg :src="c.hero" :alt="l(c.title)" width="900" height="600" fit="cover" sizes="100vw md:50vw" />
+        <NuxtImg :src="c.hero" :alt="l(c.title)" width="900" height="600" fit="cover" sizes="sm:100vw md:50vw" />
         <h2>{{ l(c.title) }}</h2>
         <p>{{ l(c.story) }}</p>
       </NuxtLink>
