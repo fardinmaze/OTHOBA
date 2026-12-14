@@ -1,0 +1,5 @@
+.page-enter-active, .page-leave-active { transition: opacity var(--dur-base) var(--ease-drape); }
+.page-enter-from, .page-leave-to { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

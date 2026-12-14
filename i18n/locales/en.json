@@ -1,0 +1,234 @@
+{
+  "nav": {
+    "collections": "Collections",
+    "gallery": "Gallery",
+    "craft": "The Craft",
+    "designs": "Saved designs",
+    "bag": "Bag",
+    "menu": "Menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "loading": "Opening the loom"
+  },
+  "status": {
+    "ready_to_ship": "Ready to ship",
+    "made_to_order": "Made to order",
+    "sold_out": "Sold out"
+  },
+  "home": {
+    "eyebrow": "Handwoven Jamdani",
+    "title": "This, or that",
+    "lead": "Choose a saree from the collections, or design your own and have it woven for you.",
+    "explore": "Explore collections",
+    "design": "Design your saree",
+    "heroAlt": "A maroon Jamdani saree with gold motifs, worn beside a gramophone",
+    "pathCollections": "Woven and ready, chosen as they are.",
+    "pathGallery": "Choose the fabric, colour, motif, border and anchal.",
+    "featuredEyebrow": "The Green Room",
+    "featured": "From the collections",
+    "motifs": "Motifs",
+    "motifsLead": "The patterns you can have woven."
+  },
+  "collections": {
+    "lead": "Sarees already woven, grouped by story.",
+    "availability": "Availability",
+    "all": "All",
+    "price": "Price",
+    "sort": "Sort",
+    "featured": "Featured",
+    "newest": "Newest",
+    "none": "No saree matches these choices."
+  },
+  "product": {
+    "zoom": "View closer",
+    "oneOfOne": "One of one",
+    "soldOut": "This saree has found its home. You can have one like it designed.",
+    "addToBag": "Add to bag",
+    "makeYours": "Make it your own",
+    "specs": "Details",
+    "weaver": "The weaver",
+    "weaverPending": "Weaver and village details will be added by the atelier.",
+    "related": "Also in this collection"
+  },
+  "gallery": {
+    "title": "Design your saree",
+    "lead": "One decision at a time, with the cloth and the price in view.",
+    "start": "Start from scratch",
+    "signature": "Or start from a signature design",
+    "how1": {
+      "title": "Choose",
+      "body": "Fabric, ground, motif, border, anchal and finishing."
+    },
+    "how2": {
+      "title": "Review",
+      "body": "Save the design and share it with family."
+    },
+    "how3": {
+      "title": "Weave",
+      "body": "Weavers make it to order over several weeks."
+    }
+  },
+  "custom": {
+    "title": "Design your saree",
+    "steps": {
+      "fabric": "Fabric",
+      "ground": "Ground",
+      "motif": "Motif",
+      "border": "Border",
+      "anchal": "Anchal",
+      "finishing": "Finishing",
+      "review": "Review"
+    },
+    "help": {
+      "fabric": "The yarn sets the weight and how fine the motifs can be.",
+      "ground": "The body colour of the saree.",
+      "motif": "The pattern woven into the ground.",
+      "border": "The paar frames the length of the saree.",
+      "anchal": "The end piece that falls over the shoulder.",
+      "finishing": "The last touches, and a note to the atelier.",
+      "review": "Check every choice."
+    },
+    "families": {
+      "naturals": "Whites and naturals",
+      "reds": "Reds",
+      "blues": "Blues",
+      "greens": "Greens",
+      "darks": "Darks"
+    },
+    "sizes": {
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large"
+    },
+    "densities": {
+      "sparse": "Sparse",
+      "regular": "Regular",
+      "dense": "Dense"
+    },
+    "widths": {
+      "narrow": "Narrow",
+      "medium": "Medium",
+      "wide": "Wide"
+    },
+    "views": {
+      "full": "Full spread",
+      "motif": "Motif",
+      "border": "Border",
+      "anchal": "Anchal"
+    },
+    "view": "Preview view",
+    "pattern": "Pattern",
+    "size": "Size",
+    "density": "Density",
+    "thread": "Thread colour",
+    "secondThread": "Second thread (optional)",
+    "noSecond": "Remove second thread",
+    "style": "Style",
+    "width": "Width",
+    "matchMotif": "Match motif thread",
+    "blouseColor": "Blouse colour",
+    "note": "Note to the atelier (500 characters)",
+    "lowContrast": "Thread and ground are the same colour, so the motif will be faint.",
+    "previewEmpty": "Your saree appears here as you choose.",
+    "weeks": "{weeks} weeks",
+    "leadTime": "Woven to order in about {weeks} weeks",
+    "quoteFailed": "Price will be confirmed at checkout",
+    "back": "Back",
+    "next": "Next",
+    "edit": "Edit",
+    "name": "Name this design",
+    "untitled": "Untitled design",
+    "notChosen": "Not chosen",
+    "save": "Save",
+    "saved": "Saved to your designs in this browser",
+    "share": "Share",
+    "copied": "Link copied",
+    "incomplete": "Finish every step to add this design to your bag.",
+    "sharedTitle": "A shared design",
+    "makeCopy": "Make your own copy",
+    "startOver": "Start over",
+    "confirmClear": "Clear your design and start again?",
+    "startedFrom": "Started from {name}. Change anything.",
+    "loadFailed": "We could not open the loom just now"
+  },
+  "bag": {
+    "empty": "Your bag is empty.",
+    "yourDesign": "Your design",
+    "viewDesign": "View design",
+    "unavailable": "This is no longer available. Please remove it.",
+    "remove": "Remove",
+    "total": "Total",
+    "shipping": "Shipping",
+    "shippingPending": "To be confirmed",
+    "payNow": "Pay now",
+    "balance": "Pay before dispatch",
+    "checkout": "Checkout",
+    "view": "View bag",
+    "continue": "Continue shopping",
+    "failed": "We could not check prices. Please try again."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "email": "Email",
+    "phone": "Phone",
+    "name": "Full name",
+    "address": "Address",
+    "city": "City",
+    "country": "Country",
+    "review": "Review order",
+    "pay": "Pay",
+    "noPayment": "Payment is not connected yet, so no order can be placed. Your details are not sent or stored."
+  },
+  "designs": {
+    "lead": "Designs are kept in this browser.",
+    "empty": "Nothing saved yet.",
+    "open": "Open",
+    "duplicate": "Duplicate",
+    "copyOf": "Copy of {name}"
+  },
+  "craft": {
+    "title": "Woven by hand, motif by motif",
+    "lead": "Jamdani is the handwoven muslin tradition of Bengal.",
+    "body": "The pattern is not printed or embroidered. The weaver lays each motif into the cloth with extra threads while the saree is still on the loom, which is why a single piece takes weeks.",
+    "imageAlt": "An olive Jamdani with woven motifs and a patterned anchal",
+    "glossary": "Motif glossary"
+  },
+  "info": {
+    "care": {
+      "title": "Care",
+      "body": "Dry clean only. Store folded in soft cotton and refold now and then."
+    },
+    "shipping": {
+      "title": "Shipping",
+      "body": "This information is being prepared."
+    },
+    "made-to-order": {
+      "title": "Made to order",
+      "body": "This information is being prepared."
+    },
+    "contact": {
+      "title": "Contact",
+      "body": "This information is being prepared."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": "This information is being prepared."
+    },
+    "terms": {
+      "title": "Terms",
+      "body": "This information is being prepared."
+    }
+  },
+  "footer": {
+    "info": "Information",
+    "preview": "Preview build. Names, prices and lead times are placeholders."
+  },
+  "error": {
+    "notFound": "This page is not on the loom",
+    "generic": "Something went wrong",
+    "home": "Back to home"
+  }
+}
