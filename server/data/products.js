@@ -4,8 +4,8 @@ const t = (en, bn) => ({ en, bn })
 const img = (name) => `/images/sarees/${name}.jpg`
 
 export const collections = [
-  { slug: 'green-room', title: t('The Green Room', 'সবুজ ঘর'), story: t('Jamdani as it is worn, photographed among arches and old gramophones.', 'খিলান ও পুরনো গ্রামোফোনের মাঝে পরিহিত জামদানি।'), hero: img('pair-2') },
-  { slug: 'loom-stills', title: t('Loom Stills', 'তাঁতের স্থিরচিত্র'), story: t('The cloth on its own, so the weave can be read closely.', 'কেবল কাপড়, যাতে বুনন কাছ থেকে দেখা যায়।'), hero: img('midnight-still') },
+  { slug: 'green-room', title: t('The Green Room', 'সবুজ ঘর'), story: t('A collection of Jamdani, brought to life through colour, texture and timeless styling.', 'রং, বুনন আর চিরকালীন সৌন্দর্যে সাজানো জামদানির এক বিশেষ সংগ্রহ।'), hero: img('pair-2') },
+  { slug: 'loom-stills', title: t('Loom Stills', 'তাঁতের স্থিরচিত্র'), story: t('Beyond the styling, closer to the craft. Discover every detail of the weave.', 'সাজসজ্জার বাইরে, বুননের আরও কাছে। দেখুন প্রতিটি সুতোর নিপুণ কারুকাজ।'), hero: img('midnight-still') },
 ]
 
 const design = (fabric, ground, motif, thread, border, anchal) => ({
@@ -36,3 +36,5 @@ export const products = [
   product('olive-jaal', 'Olive Jaal', 'জলপাই জাল', 'loom-stills', 26000, 'ready_to_ship', ['olive-still'], design('cotton-84', 'bottle', 'jaal', 'ivory', 'mat', 'hajar-buti')),
   product('silver-buti', 'Silver Buti', 'রুপালি বুটি', 'loom-stills', 28000, 'sold_out', ['silver-still'], design('muslin-100', 'ivory', 'buti', 'white', 'line', 'bands')),
 ]
+
+products.find((p) => p.slug === 'crimson-buti').description = t('A beautiful interplay of crimson and delicate buti motifs. Woven with care, this Jamdani brings understated elegance to a timeless silhouette. A piece to treasure, and perhaps one day pass on.', 'গাঢ় লালের আভায় সূক্ষ্ম বুটি নকশার মায়াবী মেলবন্ধন। যত্নে বোনা এই জামদানিতে মিশে আছে স্নিগ্ধ আভিজাত্য আর চিরকালীন সৌন্দর্য। এমন এক শাড়ি, যা আজ আপনাকে সাজাবে, হয়তো একদিন হয়ে উঠবে পরম্পরার অংশ।')

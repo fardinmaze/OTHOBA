@@ -38,3 +38,6 @@ h1[lang="bn"], h2[lang="bn"], h3[lang="bn"], .display[lang="bn"] { font-family: 
 
 .chip { min-height: 32px; padding: 0 var(--space-4); border: var(--rule); border-radius: var(--radius-sm); background: transparent; font-size: var(--text-sm); }
 .chip[aria-pressed="true"], .chip[aria-checked="true"] { background: var(--color-brand); border-color: var(--color-brand); color: var(--color-text-on-brand); }
+
+/* Wide tracking pulls Bangla letters apart. */
+:lang(bn) :is(.eyebrow, .btn) { letter-spacing: 0; }

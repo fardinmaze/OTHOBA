@@ -14,6 +14,7 @@ watch(() => store.quote?.price, (price) => {
 
 <template>
   <div class="ticker" :class="{ pending: store.quotePending }">
+    <p class="muted">{{ $t('custom.estimate') }}</p>
     <details>
       <summary><span class="price total">{{ money(shown) }}</span></summary>
       <ul>

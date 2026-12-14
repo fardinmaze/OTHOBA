@@ -256,6 +256,16 @@ Signature moves:
 3. **Drape scroll**: on product and story pages, the saree image pans slowly (ScrollTrigger scrub, max 8% translate).
 4. **Customizer swap**: when an option changes, the affected layer cross-fades in 450 ms; the rest of the saree stays still.
 
+5. **Smooth scroll**: eased wheel scrolling (GSAP ScrollSmoother). Touch scrolls natively.
+6. **Word light**: a long passage brightens word by word as it is scrolled.
+7. **Arch opening**: a brand-coloured section opens from an arch to full width.
+8. **Motif band**: motif names slide sideways with the scroll, never on their own.
+9. **Pinned steps** (1024 px and up): the three made-to-order steps hold still and light one at a time.
+10. **Hero settle** (640 px and up): the home hero narrows and rounds as it leaves.
+
+Moves 5–10 take their scrolling feel from doemedia.com/cymbiotika. Sections opt in with data
+attributes (`app/composables/useReveal.js`).
+
 Rules: animate only `transform`, `opacity`, `clip-path`. Respect `prefers-reduced-motion` by
 turning every reveal into an instant fade with no movement. No parallax on mobile below 640 px.
 
@@ -320,7 +330,7 @@ Each entry: purpose, anatomy, variants, states. Build them in `components/ui/` (
 
 ### 9.2 Layout and navigation
 
-**SiteHeader**: wordmark centered; left: Collections, Gallery (customizer), The Craft; right: search, account, bag (count). Transparent over hero (white wordmark), muslin with a bottom rule and plum wordmark after 80 px scroll. Mobile: hamburger left, wordmark center, bag right.
+**SiteHeader**: a floating muslin bar with a gold rule and pill ends; wordmark centered; left: Collections, Gallery, The Craft, language; right: saved designs, "Design your saree" button (1360 px and up), bag (count). Gold underline on hover and on the current page. Steps aside while scrolling down, returns on the way up or on keyboard focus; stays put in the customizer. Mobile: menu left, wordmark center, bag right.
 
 **SiteFooter**: plum surface, gold wordmark (`logo-1-04`), a thin row of gold Jamdani flowers as the top edge. Newsletter ("Letters from the loom"), links (Care, Shipping, Made-to-order timeline, Contact, Visit the atelier), language switch EN/বাংলা, social, legal.
 

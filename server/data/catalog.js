@@ -27,17 +27,17 @@ export const colors = [
 // Tiles are drawn on a 40 x 40 grid; PAINT is replaced with the thread colour.
 const motif = (code, en, bn, note, price, weeks, svg) => ({ code, name: t(en, bn), note, price: { sparse: price, regular: Math.round(price * 1.4), dense: Math.round(price * 1.9) }, weeks, svg })
 export const motifs = [
-  motif('buti', 'Buti', 'বুটি', t('Small flowers set apart across the ground.', 'জমিনে ছড়ানো ছোট ফুল।'), 2500, 0,
+  motif('buti', 'Buti', 'বুটি', t('Delicate floral motifs, scattered like little moments across the saree.', 'ছোট ছোট ফুলের নকশা, শাড়িজুড়ে ছড়িয়ে থাকা মায়াবী মুহূর্তের মতো।'), 2500, 0,
     '<path fill="PAINT" d="M18 12h4v6h6v4h-6v6h-4v-6h-6v-4h6z"/>'),
-  motif('jaal', 'Jaal', 'জাল', t('A net of joined diamonds over the whole cloth.', 'পুরো কাপড়ে জোড়া বরফির জাল।'), 6000, 2,
+  motif('jaal', 'Jaal', 'জাল', t('Interconnected patterns forming an intricate web across the fabric.', 'পরস্পর জড়ানো নকশায় পুরো শাড়িজুড়ে তৈরি হয় সূক্ষ্ম জালের বুনন।'), 6000, 2,
     '<path fill="none" stroke="PAINT" stroke-width="1.6" d="M20 0L40 20L20 40L0 20Z"/><path fill="PAINT" d="M20 16l4 4-4 4-4-4z"/>'),
-  motif('tercha', 'Tercha', 'তেরছা', t('Motifs running in slanted lines.', 'কোনাকুনি সারিতে মোটিফ।'), 4500, 1,
+  motif('tercha', 'Tercha', 'তেরছা', t('Slanting motifs that bring movement and rhythm to the weave.', 'তির্যকভাবে সাজানো নকশায় বুননে আসে ছন্দ আর গতিময়তা।'), 4500, 1,
     '<path fill="PAINT" d="M4 32h6v6H4zM12 24h6v6h-6zM20 16h6v6h-6zM28 8h6v6h-6z"/>'),
-  motif('phulwar', 'Phulwar', 'ফুলওয়ার', t('Rows of full flowers.', 'সারি সারি ফোটা ফুল।'), 5000, 2,
+  motif('phulwar', 'Phulwar', 'ফুলওয়ার', t('Rows of blooming floral patterns, woven with graceful detail.', 'সারি সারি ফুলের নকশায় ফুটে ওঠে বুননের কোমল সৌন্দর্য।'), 5000, 2,
     '<g fill="PAINT"><circle cx="20" cy="11" r="5"/><circle cx="29" cy="20" r="5"/><circle cx="20" cy="29" r="5"/><circle cx="11" cy="20" r="5"/><circle cx="20" cy="20" r="3"/></g>'),
-  motif('panna-hazar', 'Panna hazar', 'পান্না হাজার', t('A thousand emeralds: dense linked sprigs.', 'হাজার পান্না: ঘন গাঁথা নকশা।'), 9000, 4,
+  motif('panna-hazar', 'Panna hazar', 'পান্না হাজার', t('Dense, linked sprigs that resemble a thousand little emeralds.', 'ঘনভাবে জড়ানো লতাপাতার নকশা, যেন হাজারো পান্নার সমাহার।'), 9000, 4,
     '<g fill="PAINT"><path d="M10 4l6 6-6 6-6-6zM30 24l6 6-6 6-6-6z"/><path d="M28 8h4v4h-4zM8 28h4v4H8zM18 18h4v4h-4z"/></g>'),
-  motif('kalka', 'Kalka', 'কলকা', t('The paisley teardrop.', 'আম্রপল্লব আকৃতির কলকা।'), 5500, 2,
+  motif('kalka', 'Kalka', 'কলকা', t('The timeless paisley motif, inspired by the graceful shape of a teardrop.', 'অশ্রুবিন্দুর মতো বাঁকানো চিরচেনা কলকা নকশা।'), 5500, 2,
     '<path fill="PAINT" d="M22 6c9 8 11 18 4 24-6 5-15 2-15-6 0-6 6-9 10-6 2 2 1 5-2 5 2 3 8 1 8-5 0-4-2-8-5-12z"/>'),
 ]
 

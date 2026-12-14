@@ -126,7 +126,7 @@ function startOver() {
         <PriceTicker />
         <div>
           <button class="btn btn--secondary btn--sm" :disabled="index === 0" @click="store.step = STEPS[index - 1]">{{ $t('custom.back') }}</button>
-          <button v-if="store.step !== 'review'" class="btn btn--sm" :disabled="!store.complete(store.step)" @click="store.step = STEPS[index + 1]">{{ $t('custom.next') }}</button>
+          <button v-if="store.step !== 'review'" class="btn btn--sm" :disabled="!store.complete(store.step)" @click="store.step = STEPS[index + 1]">{{ $t(STEPS[index + 1] === 'review' ? 'custom.toReview' : 'custom.next') }}</button>
         </div>
       </div>
     </template>

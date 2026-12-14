@@ -56,7 +56,9 @@ function save() {
       </div>
     </dl>
     <p v-if="store.design.notes">{{ store.design.notes }}</p>
+    <p class="eyebrow estimate">{{ $t('custom.estimate') }}</p>
     <p class="price total">{{ money(store.quote?.price) }}</p>
+    <p class="small">{{ $t('custom.priceNote') }}</p>
     <p v-if="store.quote?.leadTimeWeeks">{{ $t('custom.leadTime', { weeks: store.quote.leadTimeWeeks }) }}</p>
 
     <button v-if="shared" class="btn btn--on-brand" @click="emit('copy')">{{ $t('custom.makeCopy') }}</button>
@@ -84,7 +86,8 @@ dl > div { display: grid; grid-template-columns: 1fr auto; border-bottom: 1px so
 dt { grid-column: 1; margin: 0; }
 dd { grid-column: 1; margin: 0; }
 .edit { grid-column: 2; grid-row: 1 / 3; background: none; border: 0; text-decoration: underline; min-width: 44px; }
-.total { font-size: var(--text-2xl); margin: var(--space-4) 0 0; }
+.total { font-size: var(--text-2xl); margin: 0; }
+.estimate { margin: var(--space-4) 0 0; }
 .field > span { color: var(--color-zari-soft); }
 .field input { color: var(--color-text-on-brand); }
 .buttons { display: flex; flex-wrap: wrap; gap: var(--space-3); }

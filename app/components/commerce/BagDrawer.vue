@@ -12,11 +12,12 @@ watch(() => route.path, () => { bag.open = false })
 </script>
 
 <template>
-  <dialog ref="dialog" class="drawer" :aria-label="$t('nav.bag')" @close="bag.open = false">
+  <dialog ref="dialog" class="drawer" :aria-label="$t('nav.bag')" @close="bag.open = false; bag.added = false">
     <div class="top">
       <h2>{{ $t('nav.bag') }}</h2>
       <button class="chip" @click="bag.open = false">{{ $t('common.close') }}</button>
     </div>
+    <p v-if="bag.added && bag.lines.length" role="status">{{ $t('bag.added') }}</p>
     <p v-if="!bag.lines.length" class="muted">{{ $t('bag.empty') }}</p>
     <template v-else>
       <BagLines :quote="quote" />

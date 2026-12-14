@@ -1,6 +1,7 @@
 <script setup>
 const localePath = useLocalePath()
 const links = ['care', 'shipping', 'made-to-order', 'contact', 'privacy', 'terms']
+const main = [['/collections', 'nav.collections'], ['/gallery', 'home.design'], ['/craft', 'nav.craft']]
 </script>
 
 <template>
@@ -8,7 +9,9 @@ const links = ['care', 'shipping', 'made-to-order', 'contact', 'privacy', 'terms
     <div class="flowers" aria-hidden="true"><UiFlower v-for="n in 14" :key="n" /></div>
     <div class="container">
       <div class="logo"><Wordmark /></div>
+      <p class="statement">{{ $t('footer.statement') }}</p>
       <nav :aria-label="$t('footer.info')">
+        <NuxtLink v-for="[to, key] in main" :key="to" :to="localePath(to)">{{ $t(key) }}</NuxtLink>
         <NuxtLink v-for="slug in links" :key="slug" :to="localePath(`/${slug}`)">{{ $t(`info.${slug}.title`) }}</NuxtLink>
       </nav>
       <p class="note">{{ $t('footer.preview') }}</p>
@@ -23,5 +26,6 @@ const links = ['care', 'shipping', 'made-to-order', 'contact', 'privacy', 'terms
 nav { display: flex; flex-wrap: wrap; gap: var(--space-6); }
 a { color: var(--color-text-on-brand); font-size: var(--text-sm); }
 .logo { justify-self: start; padding: var(--space-4); background: var(--color-bg); --logo-height: 112px; }
+.statement { margin: 0; font-family: var(--font-display); font-size: var(--text-xl); }
 .note { font-size: var(--text-xs); margin: 0; }
 </style>

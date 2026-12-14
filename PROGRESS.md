@@ -2,6 +2,36 @@
 
 Newest entries first.
 
+## 2026-12-14 (6): website UX copy
+
+### Done
+- Applied the English and Bangla copy to navigation, home, collections, product, design, craft, info, bag, saved designs and footer
+- New home sections: two ways to find a saree, final call to action; care and made-to-order pages have step lists
+
+### Not built (the copy describes them, the site has no feature for them yet)
+- Contact form, newsletter signup, search, saving or sharing a single saree, remove confirmation
+
+### Needs client confirmation
+- "Final price and weaving timeline will be confirmed before production begins"
+- The made-to-order steps, including the quality check
+- "Centuries-old tradition" and the other heritage statements
+- Shipping coverage, times, charges, returns; contact details
+
+## 2026-12-14 (5): new hero film and header
+
+### Done
+- Hero plays the client's Reel 1 v2 (`public/videos/hero.mp4`, 64 s, silent), whole beside the headline on wide screens
+- The three green-room reels moved to their own section after the made-to-order steps
+- Floating header with gold rule, design button, bag count; steps aside while scrolling down
+
+## 2026-12-14 (4): scroll effects
+
+### Done
+- Smooth scrolling, word-by-word text, arch opening, motif band, pinned steps, image wipe and pan, settling hero
+- New home sections built from existing copy: motif band, craft statement, made-to-order steps
+- Reduced motion turns all of it off
+- Default layout content now sits in `#smooth-content`: fixed or sticky elements must go outside it
+
 ## 2026-12-14 (3): logos, favicon and video hero
 
 ### Done

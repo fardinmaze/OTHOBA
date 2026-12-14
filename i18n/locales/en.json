@@ -1,77 +1,116 @@
 {
   "nav": {
     "collections": "Collections",
-    "gallery": "Gallery",
+    "gallery": "Design Your Saree",
     "craft": "The Craft",
-    "designs": "Saved designs",
+    "designs": "Saved Designs",
     "bag": "Bag",
-    "menu": "Menu"
+    "menu": "Menu",
+    "hint": {
+      "collections": "Discover the collection",
+      "gallery": "Bring your vision to life",
+      "craft": "Stories woven by hand",
+      "care": "Keep its beauty alive",
+      "shipping": "From our loom to your home",
+      "contact": "We'd love to hear from you"
+    }
   },
   "common": {
     "close": "Close",
     "cancel": "Cancel",
     "retry": "Retry",
-    "loading": "Opening the loom"
+    "loading": "A little patience, something beautiful is taking shape."
   },
   "status": {
-    "ready_to_ship": "Ready to ship",
-    "made_to_order": "Made to order",
+    "ready_to_ship": "Ready to Ship",
+    "made_to_order": "Made to Order",
     "sold_out": "Sold out"
   },
   "home": {
-    "eyebrow": "Handwoven Jamdani",
-    "title": "This, or that",
-    "lead": "Choose a saree from the collections, or design your own and have it woven for you.",
-    "explore": "Explore collections",
-    "design": "Design your saree",
+    "eyebrow": "The art of handwoven Jamdani",
+    "title": "This, or that. Or something entirely yours.",
+    "lead": "Some stories are already woven. Others are waiting for you to imagine. Discover our handwoven Jamdani collection, or create a saree of your own, thread by thread.",
+    "explore": "Explore Collections",
+    "design": "Design Your Saree",
     "heroAlt": "Models wearing Othoba Jamdani sarees",
-    "pathCollections": "Woven and ready, chosen as they are.",
-    "pathGallery": "Choose the fabric, colour, motif, border and anchal.",
-    "featuredEyebrow": "The Green Room",
-    "featured": "From the collections",
-    "motifs": "Motifs",
-    "motifsLead": "The patterns you can have woven.",
+    "pathCollections": "Each saree carries its own character, woven by hand and ready to become part of your story.",
+    "pathGallery": "Choose your colours, motifs, borders and anchal. Bring your vision to life, one thread at a time.",
+    "featuredEyebrow": "A curated selection",
+    "featured": "From the collections.",
+    "motifs": "Every motif tells a story.",
+    "motifsLead": "Jamdani is a language of patterns, passed down through generations. From delicate buti to intricate jaal, each motif brings a different rhythm to the weave.",
     "pause": "Pause video",
-    "play": "Play video"
+    "play": "Play video",
+    "reels": "Jamdani in motion",
+    "watch": "Watch the Craft",
+    "ways": "Two ways to find your Jamdani.",
+    "pathCollectionsTitle": "Woven and ready.",
+    "pathCollectionsCta": "Explore Collections",
+    "pathGalleryTitle": "Imagine it. We'll weave it.",
+    "pathGalleryCta": "Start Designing",
+    "featuredLead": "A little colour, a little character, a lifetime of stories. Explore Jamdani sarees selected for their distinctive patterns and timeless appeal.",
+    "allSarees": "Explore All Sarees",
+    "reelsEyebrow": "The Green Room",
+    "motifsEyebrow": "The language of threads",
+    "motifsCta": "Discover the Motifs",
+    "craftEyebrow": "Behind every thread",
+    "craftTitle": "Made slowly. Meant to last.",
+    "craftBody": "A Jamdani is never simply made. It is patiently woven, motif by motif, by hands that carry generations of knowledge. Every thread holds time, skill and a piece of Bengal's living heritage.",
+    "craftCta": "Discover the Craft",
+    "finalEyebrow": "Woven through time. Made for you.",
+    "finalTitle": "Your story deserves its own weave.",
+    "finalBody": "Whether you find it in our collection or create it from your imagination, let your Jamdani be unmistakably yours.",
+    "finalCta": "Find Your Jamdani"
   },
   "collections": {
-    "lead": "Sarees already woven, grouped by story.",
+    "lead": "Explore a collection of handwoven Jamdani sarees, each with its own colour, character and story. Find the one that feels like you.",
     "availability": "Availability",
     "all": "All",
-    "price": "Price",
-    "sort": "Sort",
+    "price": "Price Range",
+    "sort": "Sort By",
     "featured": "Featured",
     "newest": "Newest",
-    "none": "No saree matches these choices."
+    "none": "No sarees found just yet. Try changing your filters to discover more.",
+    "eyebrow": "The OTHOBA collection",
+    "title": "Woven and waiting to be yours.",
+    "color": "Colour",
+    "clear": "Clear All"
   },
   "product": {
     "zoom": "View closer",
-    "oneOfOne": "One of one",
+    "oneOfOne": "One of a Kind",
     "soldOut": "This saree has found its home. You can have one like it designed.",
-    "addToBag": "Add to bag",
-    "makeYours": "Make it your own",
-    "specs": "Details",
-    "weaver": "The weaver",
+    "addToBag": "Add to Bag",
+    "makeYours": "Make It Your Own",
+    "specs": "Fabric & Details",
+    "weaver": "The Artisan",
     "weaverPending": "Weaver and village details will be added by the atelier.",
-    "related": "Also in this collection"
+    "related": "A little more to fall for.",
+    "care": "Care Instructions",
+    "shipping": "Shipping & Returns",
+    "relatedLead": "If this one caught your eye, perhaps another will capture your heart.",
+    "ground": "Base Colour"
   },
   "gallery": {
-    "title": "Design your saree",
-    "lead": "One decision at a time, with the cloth and the price in view.",
+    "title": "A saree, shaped by you.",
+    "lead": "Some designs are waiting to be discovered. Others begin with an idea of your own. Choose the details, explore the possibilities, and let our weavers bring your Jamdani to life.",
     "start": "Start from scratch",
-    "signature": "Or start from a signature design",
+    "signature": "Not sure where to begin?",
     "how1": {
       "title": "Choose",
-      "body": "Fabric, ground, motif, border, anchal and finishing."
+      "body": "Start with the details. Select your fabric, base colour, motif, border, anchal and finishing."
     },
     "how2": {
       "title": "Review",
-      "body": "Save the design and share it with family."
+      "body": "See your design come together. Review the details, check the estimated price and save your creation."
     },
     "how3": {
       "title": "Weave",
-      "body": "Weavers make it to order over several weeks."
-    }
+      "body": "Once confirmed, your design goes to our weavers. A unique saree, patiently brought to life by hand."
+    },
+    "eyebrow": "Your imagination, our craft",
+    "signatureLead": "Begin with one of our signature designs. Make it your own, or let it inspire something new.",
+    "useSignature": "Start with This Design"
   },
   "custom": {
     "title": "Design your saree",
@@ -121,7 +160,7 @@
       "border": "Border",
       "anchal": "Anchal"
     },
-    "view": "Preview view",
+    "view": "Saree Preview",
     "pattern": "Pattern",
     "size": "Size",
     "density": "Density",
@@ -144,9 +183,9 @@
     "name": "Name this design",
     "untitled": "Untitled design",
     "notChosen": "Not chosen",
-    "save": "Save",
-    "saved": "Saved to your designs in this browser",
-    "share": "Share",
+    "save": "Save My Design",
+    "saved": "Your design is safely tucked away.",
+    "share": "Share Design",
     "copied": "Link copied",
     "incomplete": "Finish every step to add this design to your bag.",
     "sharedTitle": "A shared design",
@@ -154,23 +193,40 @@
     "startOver": "Start over",
     "confirmClear": "Clear your design and start again?",
     "startedFrom": "Started from {name}. Change anything.",
-    "loadFailed": "We could not open the loom just now"
+    "loadFailed": "We could not open the loom just now",
+    "headings": {
+      "fabric": "Choose Your Fabric",
+      "ground": "Choose a Base Colour",
+      "motif": "Select Your Motif",
+      "border": "Choose Your Border",
+      "anchal": "Design Your Anchal",
+      "finishing": "Select Finishing"
+    },
+    "estimate": "Estimated Price",
+    "priceNote": "Your final price and weaving timeline will be confirmed before production begins.",
+    "toReview": "Continue to Review"
   },
   "bag": {
-    "empty": "Your bag is empty.",
+    "empty": "It looks like you haven't chosen a saree yet. Perhaps there's one waiting for you in our collection.",
     "yourDesign": "Your design",
     "viewDesign": "View design",
     "unavailable": "This is no longer available. Please remove it.",
     "remove": "Remove",
-    "total": "Total",
+    "total": "Subtotal",
     "shipping": "Shipping",
     "shippingPending": "To be confirmed",
     "payNow": "Pay now",
     "balance": "Pay before dispatch",
-    "checkout": "Checkout",
+    "checkout": "Proceed to Checkout",
     "view": "View bag",
-    "continue": "Continue shopping",
-    "failed": "We could not check prices. Please try again."
+    "continue": "Continue Shopping",
+    "failed": "We could not check prices. Please try again.",
+    "title": "Your chosen pieces.",
+    "emptyTitle": "Your bag is waiting for a story.",
+    "discover": "Discover Jamdani",
+    "added": "A lovely choice. Added to your bag.",
+    "summary": "Order Summary",
+    "reassurance": "Your chosen Jamdani is just a few steps away."
   },
   "checkout": {
     "title": "Checkout",
@@ -185,48 +241,123 @@
     "noPayment": "Payment is not connected yet, so no order can be placed. Your details are not sent or stored."
   },
   "designs": {
-    "lead": "Designs are kept in this browser.",
-    "empty": "Nothing saved yet.",
+    "lead": "Keep the designs that caught your eye, all in one place. They stay in this browser.",
+    "empty": "When a design catches your eye, save it here. You can come back to it whenever you like.",
     "open": "Open",
     "duplicate": "Duplicate",
-    "copyOf": "Copy of {name}"
+    "copyOf": "Copy of {name}",
+    "title": "Little things worth remembering.",
+    "emptyTitle": "Nothing saved just yet."
   },
   "craft": {
-    "title": "Woven by hand, motif by motif",
-    "lead": "Jamdani is the handwoven muslin tradition of Bengal.",
-    "body": "The pattern is not printed or embroidered. The weaver lays each motif into the cloth with extra threads while the saree is still on the loom, which is why a single piece takes weeks.",
+    "title": "Woven by hand, motif by motif.",
+    "lead": "Born from Bengal's rich weaving heritage, Jamdani is an art of patience and precision.",
+    "body": "Unlike printed or embroidered patterns, every motif is woven directly into the fabric by hand. It takes time, skill and an extraordinary understanding of the loom to bring each saree to life.",
     "imageAlt": "An olive Jamdani with woven motifs and a patterned anchal",
-    "glossary": "Motif glossary"
+    "glossary": "A language passed down through generations.",
+    "eyebrow": "A legacy in every thread",
+    "art": {
+      "title": "Not printed. Not embroidered. Woven.",
+      "body": "Every Jamdani motif is created while the fabric is still on the loom. With careful hands and an intricate weaving technique, the weaver introduces each pattern thread by thread. This is what makes every Jamdani special."
+    },
+    "hands": {
+      "title": "Behind every saree, a pair of skilled hands.",
+      "body": "Every saree carries the dedication of the artisan who weaves it. Their knowledge, patience and skill keep a centuries-old tradition alive, one creation at a time."
+    }
   },
   "info": {
     "care": {
       "title": "Care",
-      "body": "Dry clean only. Store folded in soft cotton and refold now and then."
+      "body": "Your Jamdani carries hours of patience and craftsmanship. A little thoughtful care will help preserve its beauty for years to come.",
+      "eyebrow": "A little care, a longer story",
+      "heading": "Keep its beauty woven into time.",
+      "items": {
+        "1": {
+          "title": "Cleaning",
+          "body": "Dry clean only. Avoid machine washing or harsh detergents."
+        },
+        "2": {
+          "title": "Storage",
+          "body": "Fold gently and store in a soft cotton or muslin cloth."
+        },
+        "3": {
+          "title": "Refolding",
+          "body": "Refold occasionally to protect the fabric from permanent creases."
+        },
+        "4": {
+          "title": "Handling",
+          "body": "Handle with care. Keep away from sharp accessories that may catch the delicate threads."
+        }
+      }
     },
     "shipping": {
       "title": "Shipping",
-      "body": "This information is being prepared."
+      "body": "Every saree deserves a thoughtful journey. We carefully prepare each order so your chosen Jamdani reaches you safely, ready to become part of your story.",
+      "eyebrow": "From our loom to your home",
+      "heading": "A little piece of Bengal, on its way to you.",
+      "items": {
+        "1": {
+          "title": "Delivery coverage"
+        },
+        "2": {
+          "title": "Estimated delivery time"
+        },
+        "3": {
+          "title": "Shipping charges"
+        },
+        "4": {
+          "title": "Order tracking"
+        },
+        "5": {
+          "title": "Delivery support"
+        }
+      },
+      "pending": "This information is being prepared."
     },
     "made-to-order": {
-      "title": "Made to order",
-      "body": "This information is being prepared."
+      "title": "Made to Order",
+      "body": "A made-to-order Jamdani begins with your choice and comes to life through the hands of our weavers. Each saree is carefully woven, making the process as meaningful as the final creation.",
+      "eyebrow": "Made with patience, just for you",
+      "heading": "Good things take time. So does a Jamdani.",
+      "items": {
+        "1": {
+          "title": "Choose your design"
+        },
+        "2": {
+          "title": "Confirm your order"
+        },
+        "3": {
+          "title": "We begin weaving"
+        },
+        "4": {
+          "title": "Quality check"
+        },
+        "5": {
+          "title": "Ready for delivery"
+        }
+      },
+      "cta": "Start Your Custom Design"
     },
     "contact": {
       "title": "Contact",
-      "body": "This information is being prepared."
+      "body": "Have a question about a saree, a custom design or an order? We'd be happy to hear from you. Let's find the right Jamdani together.",
+      "eyebrow": "We're here to listen",
+      "heading": "Every good story begins with a conversation.",
+      "pending": "Contact details will be added here."
     },
     "privacy": {
-      "title": "Privacy",
+      "title": "Privacy Policy",
       "body": "This information is being prepared."
     },
     "terms": {
-      "title": "Terms",
+      "title": "Terms & Conditions",
       "body": "This information is being prepared."
     }
   },
   "footer": {
     "info": "Information",
-    "preview": "Preview build. Names, prices and lead times are placeholders."
+    "preview": "Preview build. Names, prices and lead times are placeholders.",
+    "statement": "Rooted in Bengal. Woven by hand. Made to be yours."
   },
   "error": {
     "notFound": "This page is not on the loom",

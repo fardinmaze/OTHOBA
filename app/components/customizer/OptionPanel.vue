@@ -21,7 +21,7 @@ const matchMotif = () => store.set('anchal.colorCodes', [d.value.motif.threadCol
 
 <template>
   <div>
-    <h2>{{ $t(`custom.steps.${store.step}`) }}</h2>
+    <h2>{{ $t(`custom.headings.${store.step}`) }}</h2>
     <p class="muted">{{ $t(`custom.help.${store.step}`) }}</p>
     <p v-for="notice in store.notices" :key="notice.path" class="notice" role="status">{{ l(notice.message) }}</p>
 

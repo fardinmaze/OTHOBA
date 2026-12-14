@@ -14,13 +14,14 @@ const mine = computed(() => products.value.filter((p) => p.collection === route.
 const names = (list, code) => l(list.find((x) => x.code === code)?.name)
 // Filters live in the URL so a filtered view can be shared.
 const groups = computed(() => [
-  ['color', t('custom.steps.ground'), (v) => names(catalog.value.colors, v)],
+  ['color', t('collections.color'), (v) => names(catalog.value.colors, v)],
   ['motif', t('custom.steps.motif'), (v) => names(catalog.value.motifs, v)],
   ['fabric', t('custom.steps.fabric'), (v) => names(catalog.value.fabrics, v)],
   ['status', t('collections.availability'), (v) => t(`status.${v}`)],
 ].map(([key, label, show]) => ({ key, label, options: [...new Set(mine.value.map((p) => p[key]))].map((v) => ({ value: v, label: show(v) })) })))
 
 const setQuery = (key, value) => router.replace({ query: { ...route.query, [key]: value || undefined } })
+const filtered = computed(() => Object.keys(route.query).length > 0)
 const visible = computed(() => {
   const list = mine.value.filter((p) =>
     groups.value.every(({ key }) => !route.query[key] || p[key] === route.query[key]) &&
@@ -58,6 +59,7 @@ const visible = computed(() => {
         </select>
       </label>
     </div>
+    <p v-if="filtered"><button class="chip" @click="router.replace({ query: {} })">{{ $t('collections.clear') }}</button></p>
     <div class="grid-cards"><ProductCard v-for="p in visible" :key="p.slug" :product="p" /></div>
     <p v-if="!visible.length">{{ $t('collections.none') }}</p>
   </div>

@@ -34,6 +34,7 @@ const name = (list, code) => l(list.find((x) => x.code === code)?.name)
         <h1>{{ product.name.en }}</h1>
         <p class="muted" lang="bn">{{ product.name.bn }}</p>
         <p class="price amount">{{ money(product.price) }}</p>
+        <p v-if="product.description">{{ l(product.description) }}</p>
         <div class="actions">
           <template v-if="product.status === 'sold_out'">
             <p>{{ $t('product.soldOut') }}</p>
@@ -45,7 +46,7 @@ const name = (list, code) => l(list.find((x) => x.code === code)?.name)
           <summary>{{ $t('product.specs') }}</summary>
           <dl>
             <dt>{{ $t('custom.steps.fabric') }}</dt><dd>{{ name(catalog.fabrics, product.fabric) }}</dd>
-            <dt>{{ $t('custom.steps.ground') }}</dt><dd>{{ name(catalog.colors, product.color) }}</dd>
+            <dt>{{ $t('product.ground') }}</dt><dd>{{ name(catalog.colors, product.color) }}</dd>
             <dt>{{ $t('custom.steps.motif') }}</dt><dd>{{ name(catalog.motifs, product.motif) }}</dd>
           </dl>
         </details>
@@ -54,14 +55,18 @@ const name = (list, code) => l(list.find((x) => x.code === code)?.name)
           <p>{{ $t('product.weaverPending') }}</p>
         </details>
         <details>
-          <summary>{{ $t('info.care.title') }}</summary>
-          <p>{{ $t('info.care.body') }}</p>
+          <summary>{{ $t('product.care') }}</summary>
+          <p v-for="n in 4" :key="n">{{ $t(`info.care.items.${n}.body`) }}</p>
+        </details>
+        <details>
+          <summary>{{ $t('product.shipping') }}</summary>
+          <p>{{ $t('info.shipping.pending') }}</p>
         </details>
       </div>
     </div>
 
     <section v-if="related.length" class="section">
-      <SectionHeading :title="$t('product.related')" />
+      <SectionHeading :title="$t('product.related')" :lead="$t('product.relatedLead')" />
       <div class="grid-cards"><ProductCard v-for="p in related" :key="p.slug" :product="p" /></div>
     </section>
 

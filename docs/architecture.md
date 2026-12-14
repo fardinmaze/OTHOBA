@@ -23,7 +23,7 @@ currency for international visitors. ⚠ PLACEHOLDER: confirm markets and curren
 | Layer | Choice | Reason |
 |---|---|---|
 | Framework | **Nuxt 4** (Vue 3, **plain JavaScript**, no TypeScript) | Same family as the team's previous client site (A&T: Nuxt + GSAP), so patterns and skills carry over. Nuxt 3 reached end of life on 31 July 2026; start on 4.x. SSR/hybrid rendering for SEO on product pages. |
-| Animation | **GSAP 3 + ScrollTrigger** | Team experience; drives reveals, drape scroll and customizer layer swaps. |
+| Animation | **GSAP 3 + ScrollTrigger + ScrollSmoother** | Team experience; drives reveals, drape scroll and customizer layer swaps. ScrollSmoother eases wheel scrolling in the default layout only, so fixed or sticky elements sit outside `#smooth-content`. |
 | State | **Pinia** (+ `pinia-plugin-persistedstate` for bag and draft designs) | Customizer state is large and shared between preview, panels and price. |
 | Styling | Plain CSS with custom properties from `design-system.md`, Vue scoped styles | Tokens are the source of truth; no utility framework to fight the editorial layout. |
 | Images | `@nuxt/image` (AVIF/WebP), self-hosted fonts via `@nuxt/fonts` | Performance on image-heavy pages. |
