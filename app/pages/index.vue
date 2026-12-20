@@ -39,10 +39,6 @@ async function watchFilms() {
 
     <MotifMarquee :motifs="catalog.motifs" />
 
-    <section class="showcase" data-tone="dark">
-      <VideoReels :names="['reel-1', 'reel-2', 'reel-3']" />
-    </section>
-
     <section class="ways">
       <SectionHeading class="centred" :title="$t('home.ways')" />
       <div class="paths">
@@ -61,6 +57,10 @@ async function watchFilms() {
           <span class="btn btn--highlight">{{ $t('home.pathGalleryCta') }}</span>
         </NuxtLink>
       </div>
+    </section>
+
+    <section class="showcase" data-tone="dark">
+      <VideoReels :names="['reel-1', 'reel-2', 'reel-3']" />
     </section>
 
     <section class="statement section" data-arch>
@@ -105,7 +105,7 @@ h1 { font-size: var(--text-3xl); color: var(--color-text-on-brand); }
 .showcase :deep(.reels--many video) { width: 100%; height: 100%; min-height: 0; aspect-ratio: auto; }
 .showcase :deep(.reels--many video:not(:first-child)) { display: none; }
 .showcase :deep(.reels--many .toggle) { position: absolute; right: var(--gutter); bottom: var(--space-4); margin: 0; }
-.ways { padding: var(--section-y) var(--gutter) 0; }
+.ways { padding: var(--section-y) var(--gutter); }
 .centred { text-align: center; }
 .paths { display: grid; gap: var(--space-12) var(--gutter); }
 .paths a { padding: var(--space-4); border: 1px solid transparent; text-decoration: none; color: var(--color-text); }

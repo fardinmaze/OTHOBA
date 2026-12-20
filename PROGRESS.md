@@ -2,6 +2,11 @@
 
 Newest entries first.
 
+## 2026-12-20: home section order
+
+### Done
+- The "choose or design" cards are now the second home section, before the films
+
 ## 2026-12-20: craft section cover art
 
 ### Done
