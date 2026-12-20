@@ -2,6 +2,34 @@
 
 Newest entries first.
 
+## 2026-12-20: craft section cover art
+
+### Done
+- The home craft section is a pale ground with flower tiles (`pattern-flower.png`) and a thin border strap (`pattern-border.png`), cut from the two supplied images
+- Inline brand wordmarks are sized to the surrounding letters
+
+## 2026-12-20: brand name as wordmark
+
+### Done
+- Visible brand names in headings and hero copy are drawn as the wordmark, coloured by surface (`BrandText`)
+- Bangla light surfaces use a plum wordmark cut from `logo-1-02` instead of the stacked lockup
+
+## 2026-12-20: Bangla font
+
+### Done
+- Bangla text uses Li Alinur Bihongo (files in `public/fonts/`), with the required lipighor.com link in the footer
+
+### Needs before publishing
+- Lipighor's permission for web font use (admin@lipighor.com)
+- The licence forbids re-uploading the font files, so `public/fonts/` is not committed; the live site uses Noto Serif Bengali and Hind Siliguri until this is settled
+
+## 2026-12-20: Bangla by default
+
+### Done
+- Bangla is the default language at `/`; English is at `/en`; old `/bn` links redirect
+- The home hero uses `public/images/portait_bengali.jpeg` in Bangla and `hero.jpeg` in English
+- "Design your saree" is highlighted in gold in the hero and header
+
 ## 2026-12-20: still hero image
 
 ### Done

@@ -210,7 +210,7 @@ Sign in: email magic link or phone OTP ⚠ placeholder. Signing in merges guest 
 
 ## 8. Flow F: language and currency
 
-- Language switch in header (desktop) and menu (mobile): EN ⇄ বাংলা, keeps the current page (`/products/x` ⇄ `/bn/products/x`). Remembered in a cookie.
+- Language switch in header (desktop) and menu (mobile): EN ⇄ বাংলা, keeps the current page (`/products/x` (Bangla, the default) ⇄ `/en/products/x`). Remembered in a cookie.
 - Bangla pages use the Bangla wordmark lockup.
 - Prices are charged in BDT. International visitors see an approximate display currency next to BDT ("৳ 48,500 ≈ £330") ⚠ confirm whether the client wants to charge in GBP/USD via Stripe instead.
 

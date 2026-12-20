@@ -28,6 +28,9 @@ h1[lang="bn"], h2[lang="bn"], h3[lang="bn"], .display[lang="bn"] { font-family: 
 .btn--secondary:hover { color: var(--color-text-on-brand); }
 .btn--on-brand { background: transparent; border-color: var(--color-text-on-brand); }
 .btn--on-brand:hover { background: var(--color-text-on-brand); color: var(--color-brand); }
+/* The one action to notice: designing a saree. */
+.btn--highlight, .btn--highlight:active { background: var(--color-zari); border-color: var(--color-zari); color: var(--color-text-strong); font-weight: 500; }
+.btn--highlight:hover { background: var(--color-zari-soft); color: var(--color-text-strong); }
 .btn--sm { min-height: 40px; padding: 0 var(--space-4); }
 .btn:disabled { background: transparent; border-color: var(--color-text-disabled); color: var(--color-text-disabled); cursor: not-allowed; }
 

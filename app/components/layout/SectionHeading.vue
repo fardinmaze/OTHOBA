@@ -9,8 +9,8 @@ defineProps({
 
 <template>
   <div class="heading">
-    <p v-if="eyebrow" class="eyebrow" data-reveal>{{ eyebrow }}</p>
-    <component :is="as" data-reveal>{{ title }}</component>
+    <p v-if="eyebrow" class="eyebrow" data-reveal><BrandText :text="eyebrow" /></p>
+    <component :is="as" data-reveal><BrandText :text="title" /></component>
     <p v-if="lead" class="muted" data-reveal>{{ lead }}</p>
   </div>
 </template>

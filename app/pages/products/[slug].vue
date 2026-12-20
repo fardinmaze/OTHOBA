@@ -31,8 +31,8 @@ const name = (list, code) => l(list.find((x) => x.code === code)?.name)
 
       <div>
         <p class="eyebrow">{{ $t(`status.${product.status}`) }}<template v-if="product.oneOfOne"> · {{ $t('product.oneOfOne') }}</template></p>
-        <h1>{{ product.name.en }}</h1>
-        <p class="muted" lang="bn">{{ product.name.bn }}</p>
+        <h1>{{ l(product.name) }}</h1>
+        <p v-if="$i18n.locale !== 'bn'" class="muted" lang="bn">{{ product.name.bn }}</p>
         <p class="price amount">{{ money(product.price) }}</p>
         <p v-if="product.description">{{ l(product.description) }}</p>
         <div class="actions">

@@ -27,7 +27,7 @@ currency for international visitors. ⚠ PLACEHOLDER: confirm markets and curren
 | State | **Pinia** (+ `pinia-plugin-persistedstate` for bag and draft designs) | Customizer state is large and shared between preview, panels and price. |
 | Styling | Plain CSS with custom properties from `design-system.md`, Vue scoped styles | Tokens are the source of truth; no utility framework to fight the editorial layout. |
 | Images | `@nuxt/image` (AVIF/WebP), self-hosted fonts via `@nuxt/fonts` | Performance on image-heavy pages. |
-| i18n | `@nuxtjs/i18n`, locales `en` (default) and `bn`, prefix strategy (`/bn/...`) | Bilingual requirement. |
+| i18n | `@nuxtjs/i18n`, locales `bn` (default) and `en`, prefix strategy (`/en/...`; old `/bn/...` links redirect) | Bilingual requirement. |
 | CMS + admin | **Directus** (self-hosted, on PostgreSQL) | Client staff edit products, collections, customizer options, prices and order status in a friendly admin, without a custom dashboard. |
 | Database | **PostgreSQL** (shared with Directus) | Relational: options, compatibility rules, orders. |
 | Server API | **Nuxt server routes (Nitro)** in the same app | Price calculation, design validation, checkout, payment callbacks. Never trust prices from the client. |
@@ -232,7 +232,7 @@ Made-to-order payment: **advance** (⚠ PLACEHOLDER 50%) at checkout, balance be
 | `/checkout`, `/checkout/payment`, `/checkout/complete` | Checkout steps |
 | `/account`, `/account/orders/[number]`, `/account/designs` | Account |
 | `/login`, `/register` | Auth (email OTP or magic link; phone OTP for BD ⚠ PLACEHOLDER) |
-| `/bn/**` | Bangla mirror of every public page |
+| `/en/**` | English mirror of every public page |
 | `/care`, `/shipping`, `/made-to-order`, `/contact`, `/privacy`, `/terms` | Info |
 
 ---

@@ -8,7 +8,7 @@ export default defineNuxtConfig({
   piniaPluginPersistedstate: { storage: 'localStorage' },
   i18n: {
     strategy: 'prefix_except_default',
-    defaultLocale: 'en',
+    defaultLocale: 'bn',
     locales: [
       { code: 'en', language: 'en', name: 'EN', file: 'en.json' },
       { code: 'bn', language: 'bn', name: 'বাংলা', file: 'bn.json' },
@@ -19,6 +19,7 @@ export default defineNuxtConfig({
     families: [
       { name: 'Cormorant Garamond', provider: 'google', weights: [300, 500, 600], styles: ['normal', 'italic'], global: true },
       { name: 'Jost', provider: 'google', weights: [400, 500], global: true },
+      // Stand in for Li Alinur Bihongo wherever its files are not deployed.
       { name: 'Noto Serif Bengali', provider: 'google', weights: [400, 500], subsets: ['bengali'], global: true },
       { name: 'Hind Siliguri', provider: 'google', weights: [400, 500], subsets: ['bengali'], global: true },
     ],
@@ -28,10 +29,13 @@ export default defineNuxtConfig({
     '/bag': { ssr: false },
     '/checkout/**': { ssr: false },
     '/account/**': { ssr: false },
-    '/bn/gallery/design/**': { ssr: false },
-    '/bn/bag': { ssr: false },
-    '/bn/checkout/**': { ssr: false },
-    '/bn/account/**': { ssr: false },
+    '/en/gallery/design/**': { ssr: false },
+    '/en/bag': { ssr: false },
+    '/en/checkout/**': { ssr: false },
+    '/en/account/**': { ssr: false },
+    // Bangla used to live under /bn; keep shared links working.
+    '/bn': { redirect: '/' },
+    '/bn/**': { redirect: '/**' },
   },
   app: { head: { title: 'OTHOBA', link: [
     { rel: 'icon', href: '/favicon.ico', sizes: '32x32' },

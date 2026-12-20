@@ -1,4 +1,9 @@
 /* Tokens from docs/design-system.md §3–6. Components use semantic tokens only. */
+/* Bangla face: Li Alinur Bihongo (lipighor.com). Web use needs Lipighor's permission by
+   email and a footer backlink. Limited to Bangla so Latin text keeps its own fonts. */
+@font-face { font-family: "Li Alinur Bihongo"; src: url("/fonts/Li%20Alinur%20Bihongo%20Unicode.ttf") format("truetype"); font-weight: 100 900; font-style: normal; font-display: swap; unicode-range: U+0964-0965, U+0980-09FF, U+200C-200D, U+25CC; }
+@font-face { font-family: "Li Alinur Bihongo"; src: url("/fonts/Li%20Alinur%20Bihongo%20Unicode%20Italic.ttf") format("truetype"); font-weight: 100 900; font-style: italic; font-display: swap; unicode-range: U+0964-0965, U+0980-09FF, U+200C-200D, U+25CC; }
+
 :root {
   --plum-900: #4A1039; --plum-700: #711D59; --plum-500: #8E3A75; --plum-100: #F1E3EC;
   --gold-200: #E3CDB9; --gold-400: #BB9071; --gold-700: #7E5A3C;
@@ -30,10 +35,10 @@
   --color-warning: var(--warning-600);
   --color-error: var(--error-600);
 
-  --font-display: "Cormorant Garamond", "Noto Serif Bengali", Georgia, serif;
-  --font-text: "Jost", "Hind Siliguri", system-ui, sans-serif;
-  --font-bangla-display: "Noto Serif Bengali", serif;
-  --font-bangla-text: "Hind Siliguri", sans-serif;
+  --font-display: "Cormorant Garamond", "Li Alinur Bihongo", "Noto Serif Bengali", Georgia, serif;
+  --font-text: "Jost", "Li Alinur Bihongo", "Hind Siliguri", system-ui, sans-serif;
+  --font-bangla-display: "Li Alinur Bihongo", "Noto Serif Bengali", serif;
+  --font-bangla-text: "Li Alinur Bihongo", "Hind Siliguri", sans-serif;
 
   --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem;
   --text-lg: clamp(1.125rem, 1rem + 0.4vw, 1.25rem);

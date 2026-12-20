@@ -172,7 +172,7 @@ a quiet sans for text. Ask the client whether the wordmark was drawn from a type
 |---|---|---|---|
 | Display (headings, hero) | **Cormorant Garamond** (300, 500, 600 + italic) | High-contrast serif, couture feel | `Georgia, serif` |
 | Text (body, UI) | **Jost** (400, 500) | Clean geometric sans, readable at small sizes | `system-ui, sans-serif` |
-| Bangla | **Noto Serif Bengali** (display) / **Hind Siliguri** (text) | Proper conjuncts, pairs with the Latin fonts | `sans-serif` |
+| Bangla | **Li Alinur Bihongo** (display and text) | Chosen by the client team; web use needs Lipighor's permission | `sans-serif` |
 
 All self-hosted via `@nuxt/fonts` (no runtime Google Fonts call). Subset Latin + Bengali.
 
@@ -182,8 +182,8 @@ All self-hosted via `@nuxt/fonts` (no runtime Google Fonts call). Subset Latin +
 :root {
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-text:    "Jost", system-ui, sans-serif;
-  --font-bangla-display: "Noto Serif Bengali", serif;
-  --font-bangla-text:    "Hind Siliguri", sans-serif;
+  --font-bangla-display: "Li Alinur Bihongo", serif;
+  --font-bangla-text:    "Li Alinur Bihongo", sans-serif;
 
   --text-xs:   0.75rem;                              /* 12  legal, captions */
   --text-sm:   0.875rem;                             /* 14  UI labels */

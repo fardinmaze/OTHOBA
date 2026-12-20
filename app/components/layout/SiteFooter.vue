@@ -15,6 +15,7 @@ const main = [['/collections', 'nav.collections'], ['/gallery', 'home.design'], 
         <NuxtLink v-for="slug in links" :key="slug" :to="localePath(`/${slug}`)">{{ $t(`info.${slug}.title`) }}</NuxtLink>
       </nav>
       <p class="note">{{ $t('footer.preview') }}</p>
+      <p class="note"><a href="https://lipighor.com" target="_blank" rel="noopener">{{ $t('footer.fontCredit') }}</a></p>
     </div>
   </footer>
 </template>

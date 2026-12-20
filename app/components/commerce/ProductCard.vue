@@ -12,8 +12,8 @@ const alt = computed(() => l(props.product.name))
       <NuxtImg v-if="product.images[1]" class="second" :src="product.images[1]" alt="" width="480" height="600" fit="cover" sizes="sm:50vw md:33vw lg:25vw" loading="lazy" />
     </div>
     <p class="eyebrow">{{ $t(`status.${product.status}`) }}</p>
-    <h3>{{ product.name.en }}</h3>
-    <p class="muted" lang="bn">{{ product.name.bn }}</p>
+    <h3>{{ l(product.name) }}</h3>
+    <p v-if="$i18n.locale !== 'bn'" class="muted" lang="bn">{{ product.name.bn }}</p>
     <p class="price">{{ money(product.price) }}</p>
   </NuxtLink>
 </template>
