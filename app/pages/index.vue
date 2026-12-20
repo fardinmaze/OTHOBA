@@ -1,6 +1,5 @@
 <script setup>
 const localePath = useLocalePath()
-const { l } = useL()
 const { t } = useI18n()
 const root = ref(null)
 useReveal(root)
@@ -11,17 +10,19 @@ const featured = computed(() => products.value.filter((p) => p.collection === 'g
 // The smooth scroller, when it is running, has to do the jump itself.
 async function watchFilms() {
   const { ScrollSmoother } = await import('gsap/ScrollSmoother')
-  const films = root.value.querySelector('.motion')
+  const films = root.value.querySelector('.showcase')
   const smoother = ScrollSmoother.get()
   if (smoother) smoother.scrollTo(films, true)
   else films.scrollIntoView()
 }
-const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll('PAINT', 'var(--color-brand)')
 </script>
 
 <template>
   <div ref="root">
-    <section class="hero" data-hero>
+    <section class="hero" data-hero data-tone="dark">
+      <div class="hero-band">
+        <NuxtImg src="/images/hero.jpeg" :alt="$t('home.heroImageAlt')" width="2688" height="1512" sizes="sm:200vw md:100vw" preload loading="eager" fetchpriority="high" />
+      </div>
       <div class="words">
         <p class="eyebrow" data-reveal>{{ $t('home.eyebrow') }}</p>
         <h1 data-reveal>{{ $t('home.title') }}</h1>
@@ -32,10 +33,13 @@ const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll(
           <button class="watch" @click="watchFilms">{{ $t('home.watch') }}</button>
         </div>
       </div>
-      <div class="film"><VideoReels :names="['hero']" /></div>
     </section>
 
     <MotifMarquee :motifs="catalog.motifs" />
+
+    <section class="showcase" data-tone="dark">
+      <VideoReels :names="['reel-1', 'reel-2', 'reel-3']" />
+    </section>
 
     <section class="ways">
       <SectionHeading class="centred" :title="$t('home.ways')" />
@@ -48,7 +52,7 @@ const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll(
           <span class="more">{{ $t('home.pathCollectionsCta') }}</span>
         </NuxtLink>
         <NuxtLink :to="localePath('/gallery')">
-          <div class="frame" data-wipe data-drape><NuxtImg src="/images/sarees/olive-still.jpg" alt="" width="800" height="1000" fit="cover" sizes="sm:100vw md:50vw" loading="lazy" /></div>
+          <div class="frame" data-wipe data-drape><NuxtImg src="/images/portait.jpeg" alt="" width="800" height="1000" fit="cover" sizes="sm:100vw md:50vw" loading="lazy" /></div>
           <p class="eyebrow">{{ $t('nav.gallery') }}</p>
           <h3>{{ $t('home.pathGalleryTitle') }}</h3>
           <p>{{ $t('home.pathGallery') }}</p>
@@ -57,27 +61,11 @@ const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll(
       </div>
     </section>
 
-    <section class="statement section" data-arch>
+    <section class="statement section" data-arch data-tone="brand">
       <p class="eyebrow">{{ $t('home.craftEyebrow') }}</p>
       <h2>{{ $t('home.craftTitle') }}</h2>
       <ScrollWords :key="$t('home.craftBody')" :text="$t('home.craftBody')" />
       <NuxtLink class="btn btn--on-brand" :to="localePath('/craft')">{{ $t('home.craftCta') }}</NuxtLink>
-    </section>
-
-    <section class="how" data-pin>
-      <div class="container">
-        <SectionHeading :title="$t('gallery.title')" />
-        <ol>
-          <li v-for="n in 3" :key="n" data-step><h3>{{ $t(`gallery.how${n}.title`) }}</h3><p>{{ $t(`gallery.how${n}.body`) }}</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="motion section">
-      <div class="container">
-        <SectionHeading :eyebrow="$t('home.reelsEyebrow')" :title="$t('home.reels')" />
-        <VideoReels :names="['reel-1', 'reel-2', 'reel-3']" />
-      </div>
     </section>
 
     <section class="container section">
@@ -87,19 +75,6 @@ const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll(
     </section>
 
     <UiDivider />
-
-    <section class="container section">
-      <SectionHeading :eyebrow="$t('home.motifsEyebrow')" :title="$t('home.motifs')" :lead="$t('home.motifsLead')" />
-      <ul class="motifs">
-        <li v-for="m in catalog.motifs" :key="m.code">
-          <svg viewBox="0 0 40 40" aria-hidden="true" v-html="thumb(m.svg)" />
-          <p>{{ m.name.en }}</p>
-          <p class="muted" lang="bn">{{ m.name.bn }}</p>
-          <p class="muted">{{ l(m.note) }}</p>
-        </li>
-      </ul>
-      <p class="all"><NuxtLink class="btn btn--secondary" :to="localePath('/craft')">{{ $t('home.motifsCta') }}</NuxtLink></p>
-    </section>
 
     <section class="final section">
       <p class="eyebrow" data-reveal>{{ $t('home.finalEyebrow') }}</p>
@@ -111,14 +86,23 @@ const thumb = (svg) => svg.replaceAll('PAINT2', 'var(--color-zari)').replaceAll(
 </template>
 
 <style scoped>
-/* Phones: the film first, the words below it, so neither covers the other. */
-.hero { display: grid; padding-top: var(--header-height); background: var(--color-surface-brand); color: var(--color-text-on-brand); }
-.film { order: -1; height: 68svh; min-height: 420px; margin-top: var(--space-3); }
-.words { padding: var(--space-12) var(--gutter) var(--space-16); }
+/* A narrow strip of the studio, shading into the dark ground that carries the title. */
+.hero { background: var(--color-surface-dark); color: var(--color-text-on-brand); text-align: center; }
+.hero-band { position: relative; height: calc(clamp(320px, 40vw, 70svh) + var(--header-height)); }
+.hero-band img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 52%; }
+.hero-band::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, var(--color-surface-dark), transparent 14%, transparent 55%, color-mix(in srgb, var(--color-surface-dark) 70%, transparent) 80%, var(--color-surface-dark)); }
+.words { position: relative; margin-top: calc(-1 * var(--space-12)); padding: 0 var(--gutter) var(--space-16); }
+.words p { margin-inline: auto; }
 h1 { font-size: var(--text-3xl); color: var(--color-text-on-brand); }
 .eyebrow { color: var(--color-zari-soft); }
-.ctas { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); margin-top: var(--space-8); }
+.ctas { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-4); margin-top: var(--space-8); }
 .watch { min-height: 44px; padding: 0; border: 0; background: none; color: var(--color-zari-soft); font-size: var(--text-sm); text-decoration: underline; text-underline-offset: 4px; }
+/* The green-room reels, edge to edge as on the first release. Phones show only the first. */
+.showcase { height: calc(100svh - var(--header-height)); min-height: 420px; background: var(--color-surface-brand); }
+.showcase :deep(.reels--many .track) { display: grid; grid-template-rows: 100%; gap: 0; overflow: hidden; }
+.showcase :deep(.reels--many video) { width: 100%; height: 100%; min-height: 0; aspect-ratio: auto; }
+.showcase :deep(.reels--many video:not(:first-child)) { display: none; }
+.showcase :deep(.reels--many .toggle) { position: absolute; right: var(--gutter); bottom: var(--space-4); margin: 0; }
 .ways { padding: var(--section-y) var(--gutter) 0; }
 .centred { text-align: center; }
 .paths { display: grid; gap: var(--space-12) var(--gutter); }
@@ -131,27 +115,13 @@ h1 { font-size: var(--text-3xl); color: var(--color-text-on-brand); }
 .statement h2 { color: var(--color-text-on-brand); }
 .statement .eyebrow { max-width: none; }
 .statement :deep(.words-scroll) { margin-block: var(--space-8) var(--space-12); }
-.how { display: flex; align-items: center; min-height: 100vh; padding-block: var(--section-y); }
-.how > .container { width: 100%; }
-.how ol { list-style: none; padding: 0; margin: 0; }
-.how li { border-top: var(--rule); padding-block: var(--space-4); }
-.how li h3 { font-size: var(--text-2xl); }
-.motion { background: var(--color-surface-dark); color: var(--color-text-on-brand); }
-.motion :deep(h2) { color: var(--color-text-on-brand); }
-.motion :deep(.eyebrow) { color: var(--color-zari-soft); }
 .all { max-width: none; margin-top: var(--space-12); text-align: center; }
-.motifs { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--gutter); }
-.motifs svg { width: 72px; height: 72px; }
-.motifs p { margin: 0; font-size: var(--text-sm); }
 .final { padding-inline: var(--gutter); background: var(--color-surface); text-align: center; }
 .final p { margin-inline: auto; }
 .final .eyebrow { color: var(--color-zari-text); }
 @media (min-width: 1024px) {
   .paths { grid-template-columns: 1fr 1fr; }
-  /* The film is vertical, so it stands beside the words and is never cropped. */
-  .hero { grid-template-columns: 1fr auto; align-items: center; gap: var(--gutter); min-height: 100svh; padding-inline: var(--gutter); }
-  .words { padding: var(--space-12) 0; }
-  .film { order: 0; height: calc(100svh - var(--header-height) - var(--space-12)); aspect-ratio: 9 / 16; margin: var(--space-6) 0; padding: var(--space-2); border: 1px solid var(--color-zari); }
-  .how { padding-top: var(--header-height); }
+  .showcase :deep(.reels--many .track) { grid-template-columns: repeat(3, 1fr); }
+  .showcase :deep(.reels--many video:not(:first-child)) { display: block; }
 }
 </style>

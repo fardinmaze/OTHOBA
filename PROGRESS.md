@@ -2,6 +2,18 @@
 
 Newest entries first.
 
+## 2026-12-20: still hero image
+
+### Done
+- Home hero is now a narrow full-width strip of `public/images/hero.jpeg`, shading into the title below
+- The three green-room reels sit edge to edge just after the motif band, as on the deployed `main` hero
+- The hero film is no longer shown on the home page; `public/videos/hero.mp4` is kept
+- Header is full-width blurred glass that follows the section colour; motif band runs on its own and pauses on hover
+- Header and footer use the client wordmarks (`logo-1-01`, `1-04` to `1-07`) by surface colour, trimmed into `public/brand/`
+- Header is slimmer: 64px high (was 96px), with smaller text, logo and button
+- The "Design Your Saree" home card shows `public/images/portait.jpeg`
+- Removed the made-to-order steps and motif list sections from the home page
+
 ## 2026-12-14 (6): website UX copy
 
 ### Done

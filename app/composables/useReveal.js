@@ -8,7 +8,6 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 //   data-drape   frame whose image pans slowly (640px and up)
 //   data-words   words light up as the page scrolls
 //   data-arch    section opens from an arch to full width
-//   data-marquee row that slides sideways with the scroll
 //   data-hero    hero that narrows as it leaves (640px and up)
 //   data-pin     pinned steps, one lit at a time (1024px and up)
 export function useReveal(root) {
@@ -51,9 +50,6 @@ export function useReveal(root) {
       }
       for (const el of all('[data-arch]')) {
         gsap.fromTo(el, { clipPath: 'inset(0% 18% 0% 18% round 32vw 32vw 0vw 0vw)' }, { clipPath: 'inset(0% 0% 0% 0% round 0vw 0vw 0vw 0vw)', ease: 'none', scrollTrigger: scrub(el, 'top bottom', 'top 10%') })
-      }
-      for (const el of all('[data-marquee]')) {
-        gsap.fromTo(el, { xPercent: 0 }, { xPercent: -33, ease: 'none', scrollTrigger: scrub(el) })
       }
 
       if (!conditions.wide) return
